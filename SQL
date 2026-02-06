@@ -1,0 +1,8 @@
+SELECT 
+    COUNT(*) AS total_students,
+    SUM(marks) AS total_marks,
+    AVG(marks) AS average_marks,
+    MAX(marks) AS highest_marks,
+    MIN(marks) AS lowest_marks
+FROM students
+WHERE department = 'CSE';
